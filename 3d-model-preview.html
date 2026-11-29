@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090708">
+    <meta name="description" content="The Crimson Estate — personal portfolio of Muhammad Adam Mukhriz.">
+    <title>3D Model Preview | The Crimson Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <script src="js/script.js" defer></script>
+    <script src="js/model-preview.js" defer></script>
+</head>
+<body>
+    <div class="ambient"></div>
+    <div class="site-shell">
+        <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">☾</span> CRIMSON <em>ESTATE</em></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links" aria-label="Main navigation"><a class="" href="index.html">Home</a><a class="" href="biodata.html">Biodata</a><a class="" href="timetable.html">Timetable</a><a class="active" href="portfolio.html">Portfolio</a><a class="" href="video.html">Video</a><a class="" href="comments.html">Comments</a></nav></header>
+        <main>
+            <section class="page-banner container"><p class="eyebrow">THE MODEL ROOM</p><h1>3D Model <em>Preview</em></h1><p>Inspect the model, turn it in the light, and explore its form.</p></section><section class="model-view-layout container"><div class="model-stage framed-card reveal"><div class="model-stage-inner"><model-viewer id="model-viewer" src="assets/models/model.glb" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" exposure="1" environment-image="neutral" alt="3D model preview"><div slot="poster" class="model-poster"><span class="model-sigil">✧</span><h2>Model awaiting its arrival</h2><p>Place your GLB file at <code>assets/models/model.glb</code></p></div></model-viewer></div><div class="viewer-controls"><button type="button" id="reset-view" class="estate-button ghost">Reset view</button><button type="button" id="fullscreen-view" class="estate-button ghost">Fullscreen</button></div></div><aside class="estate-panel reveal"><p class="eyebrow">MODEL DETAILS</p><h2>Preview controls</h2><ul class="control-list"><li>Drag to rotate the model</li><li>Scroll or pinch to zoom</li><li>Use the reset control to return</li><li>Tap fullscreen for a larger view</li></ul><p class="subtle">Replace the placeholder file with your GLB model to activate this viewer.</p><a class="estate-button ghost" href="portfolio.html">← Back to Gallery</a></aside></section>
+        </main>
+        <footer class="site-footer"><div class="footer-crest">❦</div><p>THE CRIMSON ESTATE</p><small>© <span class="current-year"></span> Muhammad Adam Mukhriz · 3D Model Preview</small></footer>
+    </div>
+</body>
+</html>
