@@ -1,24 +1,237 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#090708">
-    <meta name="description" content="The Crimson Estate — personal portfolio of Muhammad Adam Mukhriz.">
+
+    <meta name="description"
+        content="The Crimson Estate — personal portfolio of Muhammad Adam Mukhriz.">
+
     <title>3D Model Preview | The Crimson Estate</title>
+
+    <!-- Existing Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
-    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+    <!-- Google Model Viewer -->
+    <script type="module"
+        src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+
+    <!-- Existing JavaScript -->
     <script src="js/script.js" defer></script>
     <script src="js/model-preview.js" defer></script>
 </head>
+
 <body>
+
     <div class="ambient"></div>
+
     <div class="site-shell">
-        <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">☾</span> CRIMSON <em>ESTATE</em></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links" aria-label="Main navigation"><a class="" href="index.html">Home</a><a class="" href="biodata.html">Biodata</a><a class="" href="timetable.html">Timetable</a><a class="active" href="portfolio.html">Portfolio</a><a class="" href="video.html">Video</a><a class="" href="comments.html">Comments</a></nav></header>
+
+        <!-- NAVIGATION -->
+        <header class="site-header">
+
+            <a class="brand" href="index.html">
+                <span class="brand-mark">☾</span>
+                CRIMSON <em>ESTATE</em>
+            </a>
+
+            <button class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="biodata.html">Biodata</a>
+
+                <a href="timetable.html">Timetable</a>
+
+                <a class="active" href="portfolio.html">Portfolio</a>
+
+                <a href="video.html">Video</a>
+
+                <a href="comments.html">Comments</a>
+
+            </nav>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
         <main>
-            <section class="page-banner container"><p class="eyebrow">THE MODEL ROOM</p><h1>3D Model <em>Preview</em></h1><p>Inspect the model, turn it in the light, and explore its form.</p></section><section class="model-view-layout container"><div class="model-stage framed-card reveal"><div class="model-stage-inner"><model-viewer id="model-viewer" src="assets/models/model.glb" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" exposure="1" environment-image="neutral" alt="3D model preview"><div slot="poster" class="model-poster"><span class="model-sigil">✧</span><h2>Model awaiting its arrival</h2><p>Place your GLB file at <code>assets/models/model.glb</code></p></div></model-viewer></div><div class="viewer-controls"><button type="button" id="reset-view" class="estate-button ghost">Reset view</button><button type="button" id="fullscreen-view" class="estate-button ghost">Fullscreen</button></div></div><aside class="estate-panel reveal"><p class="eyebrow">MODEL DETAILS</p><h2>Preview controls</h2><ul class="control-list"><li>Drag to rotate the model</li><li>Scroll or pinch to zoom</li><li>Use the reset control to return</li><li>Tap fullscreen for a larger view</li></ul><p class="subtle">Replace the placeholder file with your GLB model to activate this viewer.</p><a class="estate-button ghost" href="portfolio.html">← Back to Gallery</a></aside></section>
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="page-banner container">
+
+                <p class="eyebrow">THE MODEL ROOM</p>
+
+                <h1>
+                    3D Model <em>Preview</em>
+                </h1>
+
+                <p>
+                    Inspect the model, turn it in the light,
+                    and explore its form.
+                </p>
+
+            </section>
+
+
+            <!-- 3D MODEL SECTION -->
+            <section class="model-view-layout container">
+
+                <!-- MODEL VIEWER -->
+                <div class="model-stage framed-card reveal">
+
+                    <div class="model-stage-inner">
+
+                        <model-viewer
+                            id="model-viewer"
+
+                            src="https://pub-ea13e51270344d87b05bf26bb2ff6b83.r2.dev/MMweb/models/cw.glb"
+
+                            alt="Interactive 3D model preview"
+
+                            camera-controls
+
+                            auto-rotate
+                            rotation-per-second="18deg"
+
+                            shadow-intensity="1"
+
+                            exposure="1"
+
+                            environment-image="neutral"
+
+                            camera-orbit="0deg 75deg 105%"
+
+                            field-of-view="30deg"
+
+                            interaction-prompt="auto"
+
+                            loading="eager"
+
+                            reveal="auto">
+
+                            <!-- LOADING POSTER -->
+                            <div slot="poster" class="model-poster">
+
+                                <span class="model-sigil">✧</span>
+
+                                <h2>Preparing the model</h2>
+
+                                <p>
+                                    The 3D model is being loaded
+                                    into the preview room.
+                                </p>
+
+                            </div>
+
+                        </model-viewer>
+
+                    </div>
+
+
+                    <!-- VIEWER BUTTONS -->
+                    <div class="viewer-controls">
+
+                        <button
+                            type="button"
+                            id="reset-view"
+                            class="estate-button ghost">
+
+                            Reset View
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            id="fullscreen-view"
+                            class="estate-button ghost">
+
+                            Fullscreen
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MODEL INFORMATION -->
+                <aside class="estate-panel reveal">
+
+                    <p class="eyebrow">MODEL DETAILS</p>
+
+                    <h2>Preview Controls</h2>
+
+                    <ul class="control-list">
+
+                        <li>
+                            Drag to rotate the model
+                        </li>
+
+                        <li>
+                            Scroll or pinch to zoom
+                        </li>
+
+                        <li>
+                            Use the reset control to return
+                            to the original view
+                        </li>
+
+                        <li>
+                            Activate fullscreen for a larger view
+                        </li>
+
+                    </ul>
+
+
+                    <p class="subtle">
+
+                        Explore the model from different angles
+                        using the interactive 3D viewer.
+
+                    </p>
+
+
+                    <a class="estate-button ghost"
+                        href="portfolio.html">
+
+                        ← Back to Gallery
+
+                    </a>
+
+                </aside>
+
+            </section>
+
         </main>
-        <footer class="site-footer"><div class="footer-crest">❦</div><p>THE CRIMSON ESTATE</p><small>© <span class="current-year"></span> Muhammad Adam Mukhriz · 3D Model Preview</small></footer>
+
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+
+            <div class="footer-crest">❦</div>
+
+            <p>THE CRIMSON ESTATE</p>
+
+            <small>
+                © <span class="current-year"></span>
+                Muhammad Adam Mukhriz · 3D Model Preview
+            </small>
+
+        </footer>
+
     </div>
+
 </body>
 </html>
